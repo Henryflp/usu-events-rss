@@ -1,6 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0">
-<channel>
-  <title>Utah State University Events</title>
-  <link>https://www.usu.edu/calendar/</link>
-  <description>USU Events — Title + Date</description>
+    <channel>
+        <title>Generated RSS Feed</title>
+        <description>RSS feed generated using CrazyOnlineTools</description>
+        <link>https://www.crazyonlinetools.com/rss-feed-generator</link>
+        
+        <item>
+            <title>USU calendar</title>
+            <description>IT displays all the events on campus with dates updated</description>
+            <link>https://www.usu.edu/calendar/?type=0&subtype=0&audience=0&sponsor=0&subsponsor=0</link>
+        </item>
+        
+    </channel>
+</rss>
